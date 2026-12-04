@@ -22,7 +22,7 @@ class ImageProcessorService
       .source(@image)
       .resize_to_limit(2000, 2000)
       .strip
-      .format("webp")
+      .convert("webp")
       .quality(75)
       .define("webp:lossless=false")
       .define("webp:method=6")
