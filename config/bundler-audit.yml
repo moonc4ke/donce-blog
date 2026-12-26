@@ -4,6 +4,6 @@
 ignore:
   - CVE-THAT-DOES-NOT-APPLY
 
-  # 2026-12-24: the fixed releases came out less than three days ago. Remove
-  # these with their updates, from 2026-12-26.
+  # 2026-12-24: the fixed release came out less than three days ago. Remove
+  # this with its update, from 2026-12-27.
   - GHSA-g89x-j74c-fw84 # bootsnap < 1.27.1, needs local access
