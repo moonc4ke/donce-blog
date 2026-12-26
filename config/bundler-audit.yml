@@ -7,5 +7,3 @@ ignore:
   # 2026-12-24: the fixed releases came out less than three days ago. Remove
   # these with their updates, from 2026-12-26.
   - GHSA-g89x-j74c-fw84 # bootsnap < 1.27.1, needs local access
-  - GHSA-f2h7-gh53-jh39 # rdoc < 8.2.0, only its preview server
-  - GHSA-r7hm-9qmr-qfh4 # rdoc < 8.2.0, only its ri server on Windows
